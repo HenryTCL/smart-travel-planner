@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart Travel Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+  <h1>✈️ Smart Travel Planner</h1>
+
+  <!-- AUTH SECTION -->
+  <div id="auth-section">
+    <div class="card">
+      <h2>Login / Register</h2>
+      <input type="text" id="username" placeholder="Username (register only)" />
+      <input type="email" id="email" placeholder="Email" />
+      <input type="password" id="password" placeholder="Password" />
+      <div class="btn-group">
+        <button onclick="register()">Register</button>
+        <button onclick="login()">Login</button>
+      </div>
+      <p id="auth-msg" class="msg"></p>
+    </div>
+  </div>
+
+  <!-- MAIN APP (shown after login) -->
+  <div id="main-section" style="display:none;">
+
+    <div class="topbar">
+      <span id="welcome-msg"></span>
+      <button onclick="logout()" class="btn-danger">Logout</button>
+    </div>
+
+    <!-- Add Trip -->
+    <div class="card">
+      <h2>Add New Trip</h2>
+      <input type="text" id="destination" placeholder="Destination (e.g. Paris)" />
+      <input type="text" id="country" placeholder="Country (e.g. France)" />
+      <input type="date" id="start_date" />
+      <input type="date" id="end_date" />
+      <textarea id="notes" placeholder="Notes..."></textarea>
+      <input type="number" id="rating" min="1" max="5" placeholder="Rating (1-5)" />
+      <button onclick="addTrip()">Add Trip</button>
+      <p id="trip-msg" class="msg"></p>
+    </div>
+
+    <!-- Weather Search -->
+    <div class="card">
+      <h2>🌤️ Check Weather</h2>
+      <input type="text" id="weather-city" placeholder="Enter city name" />
+      <button onclick="checkWeather()">Get Weather</button>
+      <div id="weather-result"></div>
+    </div>
+
+    <!-- My Trips -->
+    <div class="card">
+      <h2>📋 My Trips</h2>
+      <button onclick="loadTrips()">Refresh Trips</button>
+      <div id="trips-list"></div>
+    </div>
+
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

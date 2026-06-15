@@ -1,0 +1,24 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', sans-serif; background: #f0f4f8; color: #333; }
+.container { max-width: 800px; margin: 30px auto; padding: 20px; }
+h1 { text-align: center; color: #1a73e8; margin-bottom: 20px; }
+.card { background: white; border-radius: 12px; padding: 24px; margin-bottom: 20px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+.card h2 { margin-bottom: 16px; color: #444; }
+input, textarea { width: 100%; padding: 10px; margin: 6px 0; border: 1px solid #ddd;
+                  border-radius: 8px; font-size: 14px; }
+button { padding: 10px 20px; background: #1a73e8; color: white; border: none;
+         border-radius: 8px; cursor: pointer; margin-top: 8px; font-size: 14px; }
+button:hover { background: #1557b0; }
+.btn-group button { margin-right: 8px; }
+.btn-danger { background: #dc3545; }
+.btn-danger:hover { background: #a71d2a; }
+.msg { margin-top: 10px; font-size: 13px; color: green; }
+.msg.error { color: red; }
+.trip-item { border: 1px solid #eee; border-radius: 8px; padding: 12px;
+             margin-top: 12px; position: relative; }
+.trip-item h3 { color: #1a73e8; }
+.trip-item button { margin-right: 6px; margin-top: 8px; font-size: 12px; padding: 6px 12px; }
+.topbar { display: flex; justify-content: space-between; align-items: center;
+          margin-bottom: 16px; }
+.weather-card { background: #e8f4f8; border-radius: 8px; padding: 16px; margin-top: 12px; }
